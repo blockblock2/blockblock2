@@ -25,7 +25,7 @@ ARE MY WORD GAMES ON SCRATCH ONLINE?
 <!-- SCRATCH-SCORE:END -->
 <!-- scratch-followers:blockblock2:start -->
 <p align="center">
-  <a href="https://scratch.mit.edu/users/blockblock2/followers/"><img src="followers-card.svg?v=af2a1867" width="100%" alt="98 Scratch followers"></a>
+  <a href="https://scratch.mit.edu/users/blockblock2/followers/"><img src="followers-card.svg?v=c393c737" width="100%" alt="100 Scratch followers"></a>
 </p>
 <p align="center"><a href="https://github.com/blockblock2/blockblock2/blob/main/Follower.md"><b>View all followers here →</b></a></p>
 <!-- scratch-followers:blockblock2:end -->
