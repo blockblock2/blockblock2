@@ -14,8 +14,8 @@ ARE MY WORD GAMES ON SCRATCH ONLINE?
 <p align="center">Developer of the Generic Black AND MANY MORE series 🕹️</p>
 
 <!-- SCRATCHAVERSARY:START -->
-🐱 **185 days** until my 3rd Scratchaversary (July 2, 2027)  
-`██████████░░░░░░░░░░` 49%  
+🐱 **184 days** until my 3rd Scratchaversary (July 2, 2027)  
+`██████████░░░░░░░░░░` 50%  
 <sub>Scratcher since July 2, 2024</sub>
 <!-- SCRATCHAVERSARY:END -->
 <!-- SCRATCH-SCORE:START -->
